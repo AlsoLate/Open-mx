@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "mx-addon",
+  "version": "2.1.4",
+  "name": "MxAddon",
+  "description": "Dev Client",
+  "authors": [
+    "unknown"
+  ],
+  "accessWidener": "addon.accesswidener",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "dev.mx.addon.Addon"
+    ]
+  },
+  "mixins": [
+    "addon.mixins.json"
+  ],
+  "icon": "assets/mx/icon.png",
+  "depends": {
+    "fabricloader": "\u003e\u003d0.15.0",
+    "minecraft": "1.21.1",
+    "java": "\u003e\u003d17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/ffmpeg-7.1.1-1.5.12-windows-x86_64.jar"
+    },
+    {
+      "file": "META-INF/jars/ffmpeg-7.1.1-1.5.12.jar"
+    },
+    {
+      "file": "META-INF/jars/javacpp-1.5.12.jar"
+    },
+    {
+      "file": "META-INF/jars/javacv-1.5.12.jar"
+    },
+    {
+      "file": "META-INF/jars/okhttp-4.12.0.jar"
+    },
+    {
+      "file": "META-INF/jars/okio-jvm-3.6.0.jar"
+    },
+    {
+      "file": "META-INF/jars/reactive-streams-1.0.4.jar"
+    },
+    {
+      "file": "META-INF/jars/rxjava-3.1.8.jar"
+    },
+    {
+      "file": "META-INF/jars/satin-2.0.0.jar"
+    },
+    {
+      "file": "META-INF/jars/signalr-7.0.0.jar"
+    }
+  ]
+}

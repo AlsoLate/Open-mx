@@ -1,0 +1,27 @@
+package io.reactivex.rxjava3.internal.operators.flowable;
+
+import io.reactivex.rxjava3.core.Flowable;
+import io.reactivex.rxjava3.core.SingleSource;
+import io.reactivex.rxjava3.functions.Function;
+import org.reactivestreams.Publisher;
+import org.reactivestreams.Subscriber;
+
+/* JADX INFO: loaded from: mx-addon-2.1.4crk.jar:META-INF/jars/rxjava-3.1.8.jar:io/reactivex/rxjava3/internal/operators/flowable/FlowableFlatMapSinglePublisher.class */
+public final class FlowableFlatMapSinglePublisher<T, R> extends Flowable<R> {
+    final Publisher<T> source;
+    final Function<? super T, ? extends SingleSource<? extends R>> mapper;
+    final boolean delayErrors;
+    final int maxConcurrency;
+
+    public FlowableFlatMapSinglePublisher(Publisher<T> source, Function<? super T, ? extends SingleSource<? extends R>> mapper, boolean delayError, int maxConcurrency) {
+        this.source = source;
+        this.mapper = mapper;
+        this.delayErrors = delayError;
+        this.maxConcurrency = maxConcurrency;
+    }
+
+    @Override // io.reactivex.rxjava3.core.Flowable
+    protected void subscribeActual(Subscriber<? super R> s) {
+        this.source.subscribe(new FlowableFlatMapSingle.FlatMapSingleSubscriber(s, this.mapper, this.delayErrors, this.maxConcurrency));
+    }
+}

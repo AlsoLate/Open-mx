@@ -1,0 +1,28 @@
+package org.bytedeco.ffmpeg.avformat;
+
+import org.bytedeco.ffmpeg.presets.avformat;
+import org.bytedeco.javacpp.FunctionPointer;
+import org.bytedeco.javacpp.Loader;
+import org.bytedeco.javacpp.Pointer;
+import org.bytedeco.javacpp.annotation.Cast;
+import org.bytedeco.javacpp.annotation.Properties;
+
+/* JADX INFO: loaded from: mx-addon-2.1.4crk.jar:META-INF/jars/ffmpeg-7.1.1-1.5.12.jar:org/bytedeco/ffmpeg/avformat/Read_packet_Pointer_byte___int.class */
+@Properties(inherit = {avformat.class})
+public class Read_packet_Pointer_byte___int extends FunctionPointer {
+    private native void allocate();
+
+    public native int call(Pointer pointer, @Cast({"uint8_t*"}) byte[] bArr, int i);
+
+    static {
+        Loader.load();
+    }
+
+    public Read_packet_Pointer_byte___int(Pointer p) {
+        super(p);
+    }
+
+    protected Read_packet_Pointer_byte___int() {
+        allocate();
+    }
+}

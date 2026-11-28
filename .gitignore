@@ -1,0 +1,26 @@
+# 服务器安全报告与凭据（严禁入库）
+渗透总结报告.md
+*报告_服务器*
+*.pcapng
+*.pcap
+sb-keys.json
+sb-meta.txt
+cf-account.txt
+*brute*.txt
+*hit*.txt
+pw10k.txt
+node-*.exe
+*受控*.exe
+QZPanel.zip
+qzweb*.zip
+qzpanel-src/
+*.log
+.env
+.env.*
+!.env.example
+
+# 大文件走 LFS
+*.dll filter=lfs diff=lfs merge=lfs -text
+*.diy filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
